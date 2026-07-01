@@ -1,0 +1,15 @@
+body {
+    background-color: aqua;
+}
+
+body.dark-mode {
+    background-color: navy;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 20px;
+    border: 2px solid green;
+    border-radius: 15px;
+    cursor: pointer;
+}
